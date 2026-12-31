@@ -16,4 +16,4 @@
 | Sand | `#CDBB98` |
 | Flasche | `#1F3A2D` |
 
-Schriften, alle frei lizenziert: Archivo, UnifrakturCook, Anton, Archivo Black, Rye, Bodoni Moda, Playfair Display.
+Schriften, alle frei lizenziert: Archivo, UnifrakturCook, Anton, Archivo Black, Rye, Bodoni Moda, Playfair Display. Runde drei nutzt dazu die Schriften aus `werkzeug/typo2.py`.

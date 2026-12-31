@@ -2,6 +2,22 @@
 
 Braucht Python 3 mit `pillow`, `numpy` und `opencv-python-headless`, für Vektoren zusätzlich Node mit `potrace`.
 
-1. Rohbilder als `raw/<Nummer>.png` und Schriften als `fonts/*.ttf` in diesen Ordner legen. Beides liegt nicht im Projekt. Die Schriften gibt es frei bei Google Fonts, die Bildstile stehen in `docs/prompts.md`.
-2. `python build.py` erzeugt Druckmotive, `python mock.py` setzt sie auf die Teile, `python export.py` schreibt die Daten der Galerie.
-3. Ergebnisse aus `site/` in den Hauptordner kopieren.
+Zwei Dinge liegen nicht im Projekt:
+
+- **Schriften** als `fonts/*.ttf` in diesem Ordner. Alle gibt es frei bei Google Fonts. Welche Datei wie heißen muss, steht oben in `typo2.py` und `build.py`.
+- **Fotos der leeren Teile** und ältere Rohbilder als `raw/<Nummer>.png`. Die Nummern stehen in `mock.py` und `designs.py`.
+
+## Runde drei (T und D)
+
+| Skript | Aufgabe |
+|---|---|
+| `typo2.py` | setzt die 40 Schrift-Designs |
+| `spots.py` | schneidet Tuschebögen aus `quelle/` und kombiniert sie mit Schrift |
+| `neu_t.py`, `neu_d.py` | Listen mit Name, Teil, Farben, Breite und Idee |
+| `runde3.py` | baut Druckmotive, Ansichten und die Sammelbilder für die Galerie |
+
+Zeichnung und Text ausprobieren geht auch ohne die Fotos: `from spots import make; make('uni',[(207,1)],'Home office').save('test.png')`
+
+## Runde eins und zwei
+
+`build.py` erzeugt Druckmotive, `mock.py` setzt sie auf die Teile, `export.py` schreibt die Daten der Galerie. Ergebnisse aus `site/` danach in den Hauptordner kopieren.

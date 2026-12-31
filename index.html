@@ -1,158 +1,124 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8">
 <title>MOC Atelier</title>
-<meta name="claude:search" content="Second Brain und Galerie für Men of Culture Offshore: 60 Designs für Shirts, Hoodies, Caps und Merch in sechs Kapiteln, dazu Logos und Recherche zu sieben Marken. Man filtert, färbt Stücke um, stimmt ab, schreibt Notizen und lädt Druckdaten. Sieht aus wie ein Kunstshop in Ziegelrot, Weiß und Kobalt. Auch: Merch-Lookbook, Moodboard, Designkatalog.">
+<meta name="claude:search" content="Designarchiv und Galerie für Men of Culture Offshore: 160 Entwürfe für Shirts, Hoodies, Caps, Taschen und Tücher, dazu Logos, Kampagnenbilder und Recherche. Man blättert als Raster oder Liste, färbt Stücke um, stimmt im Duell ab, schreibt Notizen und lädt Druckmotive. Sieht aus wie ein nüchterner Modeshop, schwarz auf weiß. Auch: Merch-Lookbook, Second Brain, Designkatalog.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:Archivo;src:url(archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}@font-face{font-family:'Bodoni Moda';src:url(bodoni.woff2) format('woff2');font-style:italic;font-weight:500;font-display:swap}
-:root{--rot:#B8281C;--ink:#17130F;--bone:#EFEBE1;--kob:#2140A8;--tile:#ECEAE5;--line:#d9d5cd;color-scheme:light}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:70px}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Archivo,Helvetica,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3{font-stretch:118%;font-weight:850;line-height:1.05;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,4.6vw,48px);letter-spacing:-.02em}
-p{margin:0;max-width:66ch}button,input,textarea,select{font:inherit;color:inherit}
-button{cursor:pointer}a{color:inherit}.w{max-width:1320px;margin:auto;padding-inline:clamp(16px,3vw,36px)}
-:focus-visible{outline:3px solid var(--kob);outline-offset:2px}
-.it{font-family:"Bodoni Moda",Didot,serif;font-style:italic;font-weight:500;font-stretch:100%;letter-spacing:0}
+:root{--ink:#111;--g:#8b8b8b;--t:#f3f3f1;--l:#111;--r:#B8281C;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--ink);font:500 15px/1.4 Archivo,Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0;font-weight:500}h2{font-size:26px;line-height:1.15;letter-spacing:-.015em}h3{font-size:15px}p{max-width:62ch}
+button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0;text-align:left}a{color:inherit}
+.w{padding-inline:clamp(14px,1.6vw,24px)}:focus-visible{outline:2px solid var(--r);outline-offset:2px}[hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top{position:sticky;top:0;z-index:9;background:#fff}.top .w>div{border-top:1px solid var(--l);display:grid;grid-template-columns:1fr auto auto;gap:6px 36px;padding:9px 0 12px;align-items:start}
+.lo{font-weight:800;font-stretch:112%;font-size:22px;line-height:1;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}.lo i{font:italic 500 23px/1 "Bodoni Moda",serif;margin-left:4px}
+.st{font-size:13px;line-height:1.25}.top nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14px}.top nav a{text-decoration:none;color:var(--g);padding:3px 0}.top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
+@media(max-width:820px){.top .w>div{grid-template-columns:1fr auto}.top nav{grid-column:1/-1;flex-wrap:nowrap;overflow-x:auto;gap:0 20px}.top nav a{padding:10px 0;flex:none}.st{text-align:right}}@media(max-width:480px){.lo{font-size:17px;padding-top:3px}.lo i{font-size:18px}.st{font-size:12px}}
+#tg .ph{grid-row:auto;aspect-ratio:4/5}
 </style></head><body>
+<header class="top"><div class="w"><div><a class="lo" href="#shop">MEN OF CULTURE<i>Offshore</i></a><div class="st"><span id="cnt"></span><br><span id="uhr"></span></div><nav aria-label="Bereiche"><a href="#shop">Designs</a><a href="#getragen">Getragen</a><a href="#duell">Duell</a><a href="#marke">Marke</a><a href="#recherche">Recherche</a><a href="#mitmachen">Mitmachen</a></nav></div></div></header>
 <style>
-.top{position:sticky;top:0;z-index:9;background:var(--rot);color:var(--bone)}
-.top .w{display:flex;gap:6px 26px;align-items:center;min-height:58px;flex-wrap:wrap;padding-block:6px}
-.top b{font-weight:850;font-stretch:118%;font-size:18px;margin-right:auto;white-space:nowrap}.top .it{font-size:20px;margin-left:5px}
-.top nav{display:flex;gap:4px;overflow-x:auto}.top nav a{flex:none;padding:10px 11px;text-decoration:none;white-space:nowrap;font-weight:550}
-.top nav a:hover,.top nav a[aria-current]{background:var(--bone);color:var(--rot)}
-.hero{background:var(--rot);color:var(--bone);overflow:hidden}
-.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:20px;min-height:min(640px,82vh)}
-.hero h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.025em}.hero p{margin:18px 0 26px;font-size:18px;max-width:44ch}
-.hero .go{display:inline-block;background:var(--bone);color:var(--rot);padding:13px 22px;text-decoration:none;font-weight:750}
-.hero .go+.go{background:none;color:inherit;box-shadow:inset 0 0 0 2px var(--bone);margin-left:8px}
-.hero .pic{align-self:end;height:min(620px,78vh);background:var(--bone);-webkit-mask:url(art/R01_mask.png) center/contain no-repeat;mask:url(art/R01_mask.png) center/contain no-repeat;margin:22px 0}
-@media(max-width:760px){.hero .w{grid-template-columns:1fr;padding-block:30px 0}.hero .pic{height:92vw}.top b{width:100%;padding-top:6px}.hero .go{margin:0 8px 8px 0!important}}
+.bar{display:flex;flex-wrap:wrap;gap:2px 18px;align-items:center;padding-block:34px 14px;font-size:14px}.bar button{color:var(--g);min-height:40px}.bar button[aria-pressed=true],.bar button:hover{color:var(--ink)}.bar select{border:0;background:none;min-height:40px;color:var(--g);max-width:170px}.bar .sp{flex:1}
+@media(max-width:820px){.bar{flex-wrap:nowrap;overflow-x:auto;padding-top:14px}.bar>*{flex:none}.bar .sp{display:none}}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding-inline:5px;grid-auto-flow:dense}@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.c{position:relative;display:block;width:100%;background:var(--t);aspect-ratio:4/5;overflow:hidden}.c .im{position:absolute;inset:0 0 34px;display:grid;place-items:center}.c .im>*{width:100%;aspect-ratio:1;display:block;object-fit:contain}
+.c .ar{width:66%!important}.c .cap{position:absolute;inset:auto 10px 9px;display:flex;justify-content:space-between;gap:8px;font-size:13px;line-height:1.2}.c .cap small{font-size:13px;color:var(--g);white-space:nowrap}
+.c.ph{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}.c.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.c.ph .cap{color:#fff;text-shadow:0 0 12px #0008}.c.ph small{color:#fff}
+.li{width:100%;border-collapse:collapse;font-size:14px}.li td{border-top:1px solid #ddd;padding:11px 10px 11px 0}.li tr{cursor:pointer}.li tr:hover td{color:var(--r)}.li td:first-child{color:var(--g);width:58px}@media(max-width:700px){.li .o{display:none}}
+.pv{position:fixed;right:24px;bottom:24px;width:min(30vw,380px);aspect-ratio:1;background:var(--t);pointer-events:none;z-index:5}.pv>*{width:100%;aspect-ratio:1;display:block}@media(hover:none){.pv{display:none}}
+.mo{display:block;margin:26px auto 70px;min-height:46px;border:1px solid var(--ink);padding:0 26px}
+.txt{padding-block:34px 80px}.txt>h2{margin-bottom:10px}
 </style>
-<header class="top"><div class="w"><b>MEN OF CULTURE<span class="it">Offshore</span></b><nav aria-label="Bereiche"><a href="#shop">Designs</a><a href="#duell">Duell</a><a href="#getragen">Getragen</a><a href="#marke">Logo und Marke</a><a href="#recherche">Recherche</a><a href="#drop">Erster Drop</a><a href="#mitmachen">Mitmachen</a></nav></div></header>
-<section class="hero"><div class="w"><div><h1>Wüste trifft Wasser</h1><p>60 Designs aus eurer roten Tusche, der Salt-Figur und dem Pokertisch. Als Logos, Prints und fertige Stücke zum Ansehen, Umfärben und Abstimmen.</p><a class="go" href="#shop">Designs ansehen</a><a class="go" href="#duell">Duell spielen</a></div><div class="pic" role="img" aria-label="Design R01: Falkner im groben Oval"></div></div></section>
+<main>
+<section id="shop"><div class="w bar" id="bar"></div><div class="grid" id="grid"></div><div class="w"><table class="li" id="li" hidden></table></div><button class="mo" id="mo">Mehr zeigen</button><div class="pv" id="pv" hidden></div></section>
+<section id="getragen" hidden><div class="w txt" style="padding-bottom:16px"><h2>Getragen</h2><p>Kampagnenbilder mit erfundenen Models. Sie zeigen teils ältere Druckfassungen.</p></div><div class="grid" id="tg" style="padding-bottom:80px"></div></section>
+<style>.vs{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:22px}.vs button{background:var(--t)}.vs button>span{display:block}.vs button>*:first-child{width:100%;aspect-ratio:1;display:block}.vs button{display:flex;flex-direction:column}.vs b{display:block;font-weight:500;padding:8px 10px}
+.dw{display:grid;grid-template-columns:minmax(0,900px) minmax(220px,1fr);gap:30px}@media(max-width:960px){.dw{grid-template-columns:1fr}}.tb{display:grid;gap:7px;margin:14px 0}.tb div{display:grid;grid-template-columns:1fr 92px;gap:10px;align-items:center;font-size:14px}.tb i{display:block;height:9px;background:var(--ink);width:var(--v)}.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}.top3 button{background:var(--t)}.top3 button>*{width:100%;aspect-ratio:1;display:block}
+.bt{border:1px solid var(--ink);min-height:44px;padding:0 18px;background:#fff}.bt.f{background:var(--ink);color:#fff}</style>
+<section id="duell" hidden><div class="w txt"><h2>Links oder rechts?</h2><p>Wähl schnell. Nach acht Duellen siehst du, welche Themen, Farben und Formen gewinnen. Danach kommen gezielt Paare, bei denen es noch unklar ist.</p><div class="dw"><div><div class="vs" id="vs"></div><button class="bt" id="sk" style="margin-top:12px">Beide nicht</button></div><div style="padding-top:22px"><h3 id="dt"></h3><div class="tb" id="tb"></div><div class="top3" id="t3"></div></div></div></div></section>
+<style>.lg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:22px 0 44px}@media(max-width:800px){.lg{grid-template-columns:repeat(2,minmax(0,1fr))}}.lg button{background:var(--t);aspect-ratio:1;display:grid;place-items:center}.lg button>*{width:58%;aspect-ratio:1}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}@media(max-width:800px){.rg{grid-template-columns:1fr}}.rg p{color:#444}.pal{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:12px}.pal span{height:74px;padding:7px;font-size:13px}
+.br{border-top:1px solid var(--ink);display:grid;grid-template-columns:.7fr repeat(3,minmax(0,1fr));gap:10px 28px;padding:14px 0 26px}.br small{display:block;color:var(--g);font-size:13px}@media(max-width:800px){.br{grid-template-columns:1fr}}</style>
+<section id="marke" hidden><div class="w txt"><h2>Marke</h2><p>Hauptlogo ist der Haubenfalke Z01. Die Hausschrift Z10 steht auf Etiketten, die Kiste Z09 auf Kartons, die Fraktur Z08 auf dem Rücken.</p><div class="lg" id="lg"></div><div class="rg"><div><h3>Strich</h3><p>Tusche, eine Farbe, Fehler bleiben drin. Gesichter bleiben leer. Kein Verlauf, kein Schatten, kein Ornament um des Ornaments willen.</p></div><div><h3>Text</h3><p>Kurz, trocken, Englisch. Echte Schriften, gesetzt wie auf Etikett, Formular oder Vereinsbrief. Nie mehr als zwei Schriften pro Stück.</p></div><div><h3>Farbe</h3><p>Ein Stoff, eine Druckfarbe.</p><div class="pal" id="pal"></div></div></div></div></section>
+<section id="recherche" hidden><div class="w txt"><h2>Recherche</h2><p style="margin-bottom:26px">Sieben Shops, durchgesehen am 31. Dezember 2026. Übernommen wird das Prinzip, nie das Motiv.</p><div id="br"></div></div></section>
+<style>form.f{display:grid;gap:9px;max-width:560px;margin-top:18px}form.f input,form.f textarea{width:100%;border:1px solid var(--ink);padding:11px;border-radius:0;background:#fff;font-size:16px}.no{border-top:1px solid #ddd;padding:11px 0;overflow-wrap:anywhere;max-width:560px}.no small{color:var(--g);display:block;font-size:13px}</style>
+<section id="mitmachen" hidden><div class="w txt"><h2>Mitmachen</h2><p>Druckmotive, Vektoren und Skripte liegen auf <a href="https://github.com/tDaisenJr/moc-atelier">GitHub</a>. Ideen kannst du dort anlegen oder hier anpinnen. Hier speichern können nur Leute, die in Claude angemeldet und zum Mitwirken eingeladen sind.</p><form class="f" id="idee"><label for="itx">Neue Idee</label><textarea id="itx" rows="3" maxlength="600"></textarea><button class="bt f" style="justify-self:start">Anpinnen</button><span id="imsg" role="status"></span></form><div id="ideen" style="margin-top:26px"></div></div></section>
+</main>
 <style>
-.shop{padding-block:52px 70px}.shop>.w>p{margin:12px 0 24px}
-.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px;align-items:center}
-.bar button,.bar select{min-height:44px;border:1.5px solid var(--ink);background:#fff;padding:0 15px;border-radius:0;font-weight:600}
-.bar button[aria-pressed=true]{background:var(--ink);color:#fff}.bar .sp{flex:1}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:26px 14px}
-@media(max-width:620px){.bar{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:3px 16px}.bar>*{flex:none!important}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 8px}}
-.card{border:0;background:none;padding:0;text-align:left;display:block;width:100%}
-.card .im{display:block;background:var(--tile);aspect-ratio:1;overflow:hidden;position:relative}
-.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}.card:hover img{transform:scale(1.035)}
-.card .im.pr img{object-fit:contain;padding:9%}
-.card b{display:block;margin-top:10px;font-weight:750;line-height:1.25}.card small{font-size:14px;color:#5d564d}
-.card .v{position:absolute;right:0;top:0;background:var(--rot);color:#fff;font-size:14px;font-weight:700;padding:4px 9px}
-</style>
-<section class="shop" id="shop"><div class="w"><h2>Die Designs</h2><p id="kap"></p><div class="bar" id="bar"></div><div class="grid" id="grid"></div></div></section>
-<style>
-.duel{background:var(--kob);color:#fff;padding-block:56px}.duel p{margin:12px 0 22px}.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:920px}.vs button{border:0;padding:0;background:none;color:inherit;text-align:left}.vs img{width:100%;aspect-ratio:1;display:block;margin-bottom:8px}.vs button:hover img{outline:6px solid #fff}
-.dw{display:grid;grid-template-columns:minmax(0,920px) minmax(220px,1fr);gap:34px;align-items:start}@media(max-width:960px){.dw{grid-template-columns:1fr}}.tb{display:grid;gap:9px;margin:14px 0}.tb div{display:grid;grid-template-columns:1fr 92px;gap:10px;align-items:center}.tb i{display:block;height:12px;background:#fff;width:var(--v)}
-.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.top3 button{border:0;padding:0;background:none}.top3 img{width:100%;display:block}.duel .bt.o{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
-</style>
-<section class="duel" id="duell"><div class="w"><h2>Links oder rechts?</h2><p>Entscheide schnell und aus dem Bauch. Die Seite lernt aus jeder Wahl, welche Themen, Farben und Formen zu euch passen, und legt dann gezielt Paare vor, bei denen sie noch unsicher ist.</p><div class="dw"><div><div class="vs" id="vs"></div><button class="bt o" id="sk" style="margin-top:14px">Beide nicht</button></div><div><h3 id="dt" style="font-size:21px"></h3><div class="tb" id="tb"></div><div class="top3" id="t3"></div></div></div></div></section>
-<style>
-.trag{background:var(--ink);color:var(--bone);padding-block:56px}.trag p{margin:12px 0 22px}
-.sl{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(16px,calc((100vw - 1248px)/2)) 12px}.sl button{flex:0 0 min(74vw,350px);scroll-snap-align:center;border:0;padding:0;background:none;color:inherit;text-align:left}
-.sl img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;margin-bottom:9px}.ar{display:flex;gap:8px}.ar button{width:46px;height:46px;border:1.5px solid var(--bone);background:none;font-size:20px}
-.worn{width:100%;height:100%;object-fit:cover}
-</style>
-<section class="trag" id="getragen"><div class="w" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px"><div><h2>Getragen</h2><p style="margin-bottom:0">Kampagnenbilder mit erfundenen Models. Das Druckbild kann in Details von der Druckdatei abweichen.</p></div><div class="ar"><button id="sl1" aria-label="Zurück">←</button><button id="sl2" aria-label="Weiter">→</button></div></div><div class="sl" id="sl" tabindex="0" aria-label="Kampagnenbilder"></div></section>
-<style>
-.marke{background:var(--bone);padding-block:60px}.lg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:26px 0 40px}
-@media(max-width:860px){.lg{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.lg button{border:0;aspect-ratio:1;padding:16%;background:#fff}.lg i{display:block;width:100%;height:100%;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
-.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}@media(max-width:860px){.rg{grid-template-columns:1fr}}
-.rg h3{font-size:21px;margin-bottom:8px}.sz{display:flex;align-items:end;gap:22px;margin-top:16px;color:var(--rot)}.sz span{display:grid;gap:6px;justify-items:center;font-size:13px;color:var(--ink)}
-.sz i{display:block;background:var(--rot);-webkit-mask:url(art/Z01_mask.png) center/contain no-repeat;mask:url(art/Z01_mask.png) center/contain no-repeat}
-.pal{display:flex;flex-wrap:wrap;margin-top:16px}.pal span{flex:1 0 74px;height:92px;padding:8px;font-size:13px;line-height:1.25}
-</style>
-<section class="marke" id="marke"><div class="w"><h2>Ein Zeichen führt, neun begleiten</h2><p style="margin-top:12px">Empfehlung: Der Haubenfalke Z01 wird Hauptlogo, die Kursive Z10 der Schriftzug für Etiketten und Kartons, die Kiste Z09 der Stempel für Versand und Arbeitskleidung. Der Rest bleibt Vorrat für Knöpfe, Patches und Schmuck.</p><div class="lg" id="lg"></div>
-<div class="rg"><div><h3>Hält das Logo klein?</h3><p>Mit Schrift erst ab etwa 25 mm Breite. Darunter steht der Falkenkopf allein, bis hinunter zum Knopf.</p><div class="sz"><span><i style="width:120px;height:120px"></i>120 px</span><span><i style="width:64px;height:64px"></i>64 px</span><span><i style="width:36px;height:36px;-webkit-mask-image:url(art/kopf_mask.png);mask-image:url(art/kopf_mask.png)"></i>36 px</span><span><i style="width:20px;height:20px;-webkit-mask-image:url(art/kopf_mask.png);mask-image:url(art/kopf_mask.png)"></i>20 px</span></div></div>
-<div><h3>Farben</h3><p>Pro Stück eine Druckfarbe, bis auf Comic und Nacht. Ziegelrot ist die Farbe, an der man euch erkennt.</p><div class="pal" id="pal"></div></div>
-<div><h3>Regeln, die alles zusammenhalten</h3><p>Der Strich ist rau und nie perfekt. Gesichter bleiben leer, außer beim hageren Mann in der gestreiften Badehose. Er ist eure Figur und taucht in Salt, Reitern, Tellern und Comic auf. Texte sind kurz, trocken und auf Englisch.</p></div></div></div></section>
-<style>
-.rech{padding-block:60px}.br{border-top:2px solid var(--ink);display:grid;grid-template-columns:minmax(0,.8fr) repeat(3,minmax(0,1fr));gap:12px 28px;padding:22px 0}.br:first-of-type{margin-top:28px}
-.br h3{font-size:22px}.br h3 a{text-decoration-thickness:2px;text-underline-offset:4px}.br small{font-size:14px;font-weight:450;font-stretch:100%;line-height:1.4;color:#5d564d;display:block;margin-top:6px}.br strong{display:block;font-size:14px;color:var(--rot)}
-@media(max-width:860px){.br{grid-template-columns:1fr}}
-</style>
-<section class="rech" id="recherche"><div class="w"><h2>Sieben Shops, sieben Lektionen</h2><p style="margin-top:12px">Durchgesehen am 31. Dezember 2026, mit Unterseiten. Übernommen wird das Prinzip, nie das Motiv.</p><div id="br"></div></div></section>
-<style>.drop{background:var(--kob);color:#fff;padding-block:60px}.drop .grid{margin-top:26px;grid-template-columns:repeat(4,minmax(0,1fr))}.drop .card small{color:#d5dcf5}.drop .card{color:#fff}@media(max-width:860px){.drop .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.mit{padding-block:60px 80px}.mit .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:22px}@media(max-width:860px){.mit .two{grid-template-columns:1fr}}
-.f{display:grid;gap:10px}.f input,.f textarea{width:100%;border:1.5px solid var(--ink);padding:12px;min-height:46px;border-radius:0;background:#fff}.bt{background:var(--rot);color:#fff;border:0;min-height:46px;padding:0 20px;font-weight:750}.bt.o{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.no{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}.no small{color:#5d564d;font-size:14px;display:block}
-</style>
-<section class="drop" id="drop"><div class="w"><h2>Vorschlag für den ersten Drop: acht Stücke</h2><p style="margin-top:12px">Zwei Logostücke, zwei Reiter, ein Teller, zwei Comics, eine Nacht. So sieht man die ganze Welt, ohne 60 Drucke zu bezahlen. Fünf davon brauchen nur eine Farbe.</p><div class="grid" id="dg"></div></div></section>
-<section class="mit" id="mitmachen"><div class="w"><h2>Mitmachen</h2><div class="two"><div><p>Wer den Link zu dieser Seite hat, kann Designs öffnen und umfärben. Stimmen und Notizen speichern Leute, die in Claude angemeldet und als Mitwirkende eingeladen sind. Druckdaten, Vektoren und Skripte liegen im GitHub-Projekt.</p><form class="f" id="idee" style="margin-top:20px"><label for="itx">Neue Idee für die Wand</label><textarea id="itx" rows="3" maxlength="600" placeholder="Zum Beispiel: Der Pelikan bekommt eine eigene Socke"></textarea><button class="bt">Idee anpinnen</button><span id="imsg" role="status"></span></form></div><div id="ideen"><div class="no">Noch keine Ideen angepinnt.</div></div></div></div></section>
-<style>
-dialog{border:0;padding:0;width:min(1180px,100vw);max-width:100vw;max-height:100dvh;height:min(820px,100dvh);background:#fff;color:var(--ink)}dialog::backdrop{background:#17130fcc}
-.dd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);height:100%}.vi{background:var(--tile);position:relative;display:grid;place-items:center;overflow:hidden}
-.in{padding:26px 26px 34px;overflow:auto}.in h2{font-size:32px}.in>p{margin:12px 0}.x{position:absolute;right:10px;top:10px;z-index:5;width:46px;height:46px;border:0;background:var(--ink);color:#fff;font-size:22px}
-@media(max-width:820px){dialog{height:100dvh}.dd{display:block;overflow:auto}.vi{height:100vw}.in{overflow:visible}}
-.gm{position:relative;width:min(100%,780px);aspect-ratio:1;isolation:isolate}.gm{-webkit-mask:var(--g) center/100% no-repeat;mask:var(--g) center/100% no-repeat}.gm>*{position:absolute;inset:0;width:100%;height:100%}
-.gm .b{background:var(--c);-webkit-mask:var(--g) center/100% no-repeat;mask:var(--g) center/100% no-repeat}.gm .a{inset:auto;object-fit:contain}
-.gm .a.m{background:var(--i);-webkit-mask:var(--p) center/contain no-repeat;mask:var(--p) center/contain no-repeat}.gm .s{mix-blend-mode:multiply}.gm .h{opacity:var(--h)}
-.solo{width:100%;height:100%;object-fit:contain;padding:6%}
-.row{display:flex;flex-wrap:wrap;gap:7px;margin:7px 0 15px}.row button{min-width:44px;height:44px;border:1.5px solid var(--line);background:#fff;padding:0 12px;font-size:15px}.row button.sw{padding:0;background:var(--s)}.row button[aria-pressed=true]{outline:3px solid var(--kob);outline-offset:1px}
-.in dl{display:grid;grid-template-columns:auto 1fr;gap:5px 16px;margin:16px 0;font-size:15px}.in dt{color:#5d564d}.in dd{margin:0}.act{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+dialog{border:0;padding:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;background:#fff;color:var(--ink)}.dd{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);height:100%}.vi{background:var(--t);display:grid;place-items:center;overflow:hidden}.in{padding:22px 24px 34px;overflow:auto}.in h2{padding-right:50px}.x{position:absolute;right:14px;top:12px;z-index:5;width:44px;height:44px;font-size:26px;text-align:center}
+@media(max-width:820px){.dd{display:block;overflow:auto}.vi{height:100vw}.in{overflow:visible}}
+.gm{position:relative;width:min(100%,92dvh);aspect-ratio:1;isolation:isolate;-webkit-mask:var(--g1) center/100% no-repeat;mask:var(--g1) center/100% no-repeat}.gm>*{position:absolute;inset:0;width:100%;height:100%}.gm .b{background:var(--c)}.gm .a{inset:auto}.gm .s{mix-blend-mode:multiply}.gm .h{opacity:var(--h)}
+.row{display:flex;flex-wrap:wrap;gap:4px 14px;margin:4px 0 16px;font-size:14px}.row button{min-height:34px;color:var(--g)}.row button[aria-pressed=true]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}.row.sw{gap:5px}.row.sw button{width:38px;height:38px;background:var(--s);border:1px solid #ddd}.row.sw button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:2px}
+.in dl{display:grid;grid-template-columns:110px 1fr;gap:3px 12px;margin:18px 0;font-size:14px}.in dt,.lb{color:var(--g);font-size:14px}.in dd{margin:0}.act{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
 </style>
 <dialog id="dlg" aria-labelledby="dn"><button class="x" id="dx" aria-label="Schließen">×</button><div class="dd"><div class="vi" id="vi"></div><div class="in" id="in"></div></div></dialog>
 <script src="daten.js"></script>
 <script>{
-const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),{D,G,B,KAP}=MOC,by=Object.fromEntries(D.map(d=>[d.id,d]));
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),{D,G,B,KAP,FAV}=MOC,by=Object.fromEntries(D.map(d=>[d.id,d]));
 const COL={Knochen:'#EFEBE1',Weiß:'#FFFFFF',Schwarz:'#141414',Marine:'#1D2A3F',Flasche:'#1F3A2D',Ochsenblut:'#4B1620',Sand:'#CDBB98',Himmel:'#BFD7E6',Senf:'#D9A227',Petrol:'#0F4C52'};
 const INK={Ziegelrot:'#B8281C',Knochen:'#EFEBE1',Schwarz:'#17130F',Kobalt:'#2140A8',Marine:'#1D2A3F',Flasche:'#1F3A2D',Ochsenblut:'#4B1620',Gold:'#D8B98A',Himmel:'#BFD7E6'};
-const DROP=['Z01','Z02','R01','R03','P01','A01','A03','N01'];
-let st={k:'alle',g:'alle',s:'nr',art:false},votes={},mine={},notes=[],ideas=[],db,uid,cur;
+let st={k:'neu',g:'alle',v:'grid',art:false,n:48},votes={},mine={},notes=[],ideas=[],db,uid,cur;
 try{mine=JSON.parse(localStorage.mocv||'{}')}catch{}
 const n=id=>Object.values(votes).filter(v=>v[id]).length+(uid?0:(mine[id]?1:0));
-const card=(d,a)=>`<button class="card" data-id="${d.id}"><span class="im ${a?'pr':''}" ${a&&d.k=='noir'?'style="background:#141414"':a&&d.mono&&/EFEBE1|BFD7E6|D8B98A/i.test(d.ink)?`style="background:${d.c}"`:''}><img loading="lazy" src="${a?'art/'+d.id+'.png':'mock/'+d.id+'.jpg'}" alt="${E(d.n)} auf ${E(G[d.g].n)}">${n(d.id)?`<span class="v">${n(d.id)} ♥</span>`:''}</span><b>${E(d.n)}</b><small>${d.id}, ${E(G[d.g].n)}</small></button>`;
-function bar(){const b=(k,v,t)=>`<button data-k="${k}" data-v="${v}" aria-pressed="${st[k]==v}">${t}</button>`;
-$('bar').innerHTML=b('k','alle','Alle 60')+Object.entries(KAP).map(([k,v])=>b('k',k,v.n)).join('')+`<select id="sg" aria-label="Teil"><option value="alle">Alle Teile</option>${Object.entries(G).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('')}</select><select id="ss" aria-label="Sortierung"><option value="nr">Nach Nummer</option><option value="v">Beliebteste zuerst</option></select><button id="sa" aria-pressed="${st.art}">Nur Druckmotiv</button>`;$('sg').value=st.g;$('ss').value=st.s}
-function grid(){let l=D.filter(d=>(st.k=='alle'||d.k==st.k)&&(st.g=='alle'||d.g==st.g));if(st.s=='v')l=[...l].sort((a,b)=>n(b.id)-n(a.id));$('grid').innerHTML=l.map(d=>card(d,st.art)).join('')||'<p>Dafür gibt es noch kein Design. Pinn unten eine Idee an.</p>';$('kap').textContent=st.k=='alle'?'Sechs Kapitel. Antippen, um Teil, Stoff und Druckfarbe zu wechseln.':KAP[st.k].t}
-$('bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='sa')st.art=!st.art;else st[b.dataset.k]=b.dataset.v;bar();grid()};
-$('bar').onchange=e=>{st[e.target.id=='sg'?'g':'s']=e.target.value;grid()};
-document.addEventListener('click',e=>{const c=e.target.closest('[data-id]');if(c)open(c.dataset.id)});
-const pm=d=>d.inv&&lum(cur.i)>.55&&lum(cur.c)<.4?d.id+'_inv_mask':d.id+'_mask';
+// Runde drei liegt in Sammelbögen, 5 x 5 Felder je Datei
+const pos=q=>`${q%5*25}% ${(q/5|0)*25}%`;
+const mock=d=>d.q!=null?`<span role="img" aria-label="${E(d.n)}" style="background:url(bogen/m${d.b}.jpg) ${pos(d.q)}/500% 500%"></span>`:`<img loading="lazy" src="mock/${d.id}.jpg" alt="${E(d.n)}">`;
 const lum=h=>{const v=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));return (v[0]*.3+v[1]*.59+v[2]*.11)/255};
-function view(){const d=cur.d,g=G[cur.g];if(cur.worn){$('vi').innerHTML=`<img class="worn" src="getragen/${d.id}.jpg" alt="${E(d.n)}, getragen">`;return}if(cur.solo){$('vi').innerHTML=d.mono?`<div class="solo" style="padding:0;width:80%;height:84%;background:${cur.i};-webkit-mask:url(art/${pm(d)}.png) center/contain no-repeat;mask:url(art/${pm(d)}.png) center/contain no-repeat"></div>`:`<img class="solo" src="art/${d.id}.png" alt="">`;$('vi').style.background=cur.c;return}
-$('vi').style.background='';const same=cur.g==d.g,w=same||d.full?d.w:Math.min(d.w0*g.sc,g.sc*.64),h=w*d.r,H=same||d.full?h:Math.min(h,g.mh),W=H/d.r,y=same||d.full?d.y:g.y0+H/2,x=same||d.full?d.x:g.x;
-$('vi').innerHTML=`<div class="gm" role="img" aria-label="${E(d.n)} auf ${E(g.n)}" style="--c:${cur.c};--g:url(teil/${cur.g}_a.png);--h:${lum(cur.c)<.35?.5:.12}"><div class="b"></div>${d.mono?`<div class="a m" style="--i:${cur.i};--p:url(art/${pm(d)}.png);left:${(x-W/2)*100}%;top:${(y-H/2)*100}%;width:${W*100}%;height:${H*100}%"></div>`:`<img class="a" src="art/${d.id}.png" alt="" style="left:${(x-W/2)*100}%;top:${(y-H/2)*100}%;width:${W*100}%;height:${H*100}%">`}<img class="s" src="teil/${cur.g}_s.png" alt=""><img class="h" src="teil/${cur.g}_h.png" alt=""></div>`}
-function info(){const d=cur.d,sw=(o,k)=>Object.entries(o).map(([a,h])=>`<button class="sw" style="--s:${h}" data-${k}="${h}" aria-pressed="${cur[k]==h}" aria-label="${a}" title="${a}"></button>`).join('');
-$('in').innerHTML=`<h2 id="dn">${E(d.n)}</h2><small>${d.id}, ${E(KAP[d.k].n)}</small><p>${E(d.idee)}</p><div>Teil</div><div class="row">${Object.entries(G).map(([k,v])=>`<button data-g="${k}" aria-pressed="${!cur.solo&&!cur.worn&&cur.g==k}">${v.n}</button>`).join('')}<button data-solo="1" aria-pressed="${!!cur.solo}">Nur Motiv</button>${MOC.T.includes(d.id)?`<button data-worn="1" aria-pressed="${!!cur.worn}">Getragen</button>`:''}</div><div>Stoff</div><div class="row">${sw(COL,'c')}</div>${d.mono?`<div>Druckfarbe</div><div class="row">${sw(INK,'i')}</div>`:d.k=='noir'?'<p><small>Dieses Motiv ist für dunkle Stoffe gebaut. Auf hellem Stoff wirkt es blass.</small></p>':''}<dl><dt>Druck</dt><dd>${E(d.t)}</dd><dt>Größe</dt><dd>${d.full?'ganze Fläche':'ca. '+d.mm+' mm breit'}</dd><dt>Ausgangspunkt</dt><dd>${E(d.ref)}</dd></dl><div class="act"><button class="bt" id="vo" aria-pressed="${!!mine[d.id]}">${mine[d.id]?'♥ Gemerkt':'♡ Gefällt mir'} (${n(d.id)})</button><button class="bt o" id="dl" hidden>Druckdatei laden</button><button class="bt o" id="nx">Nächstes</button></div><form class="f" id="nf"><label for="nt">Notiz zu diesem Design</label><textarea id="nt" rows="2" maxlength="600"></textarea><button class="bt o">Notiz speichern</button><span id="nm" role="status"></span></form><div id="nl"></div>`;$('dl').hidden=!dls;nl()}
-function nl(){const e=$('nl');if(e&&cur){e.textContent='';notes.filter(x=>x.d==cur.d.id).forEach(x=>e.append(item(x)))}}
+const mk=(d,i,c)=>{const u=d.q!=null?`url(bogen/a${d.b}.png) ${pos(d.q)}/500% 500%`:`url(art/${d.id}${d.inv&&lum(i)>.55&&lum(c)<.4?'_inv':''}_mask.png) center/contain no-repeat`;return `background:${i};-webkit-mask:${u};mask:${u}`};
+const print=(d,cl)=>d.mono?`<span class="${cl}" role="img" aria-label="${E(d.n)}" style="${mk(d,lum(d.ink)>.55?'#111111':d.ink,'#ffffff')}"></span>`:`<img class="${cl}" loading="lazy" src="art/${d.id}.png" alt="${E(d.n)}">`;
+const card=d=>`<button class="c" data-id="${d.id}"><span class="im">${st.art?print(d,'ar'):mock(d)}</span><span class="cap"><span>${E(d.n)}</span><small>${n(d.id)?n(d.id)+' ♥':d.id}</small></span></button>`;
+const foto=i=>`<button class="c ph" data-id="${i}"><img loading="lazy" src="getragen/${i}.jpg" alt="${E(by[i].n)}, getragen"><span class="cap"><span>${E(by[i].n)}</span><small>${i}</small></span></button>`;
+const list=()=>D.filter(d=>(st.k=='neu'?d.neu:st.k=='alle'?!d.arc:st.k=='fav'?FAV.includes(d.id):st.k=='arc'?d.arc:d.k==st.k&&!d.arc)&&(st.g=='alle'||d.g==st.g));
+function bar(){const b=(k,v,t)=>`<button data-k="${k}" data-v="${v}" aria-pressed="${st[k]==v}">${t}</button>`;
+$('bar').innerHTML=b('k','neu','Neu')+b('k','fav','Favoriten')+b('k','typo','Schrift')+b('k','spot','Tusche')+b('k','logo','Zeichen')+b('k','rider','Reiter')+b('k','form','Formen')+b('k','alle','Alles')+b('k','arc','Archiv')+`<select id="sg" aria-label="Teil"><option value="alle">Alle Teile</option>${Object.entries(G).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('')}</select><span class="sp"></span><button id="sa" aria-pressed="${st.art}">Nur Druck</button><span>${b('v','grid','Raster')} / ${b('v','list','Liste')}</span>`;$('sg').value=st.g}
+function grid(){const l=list(),F=st.k=='alle'&&!st.art?MOC.T:[],o=[];$('grid').hidden=st.v!='grid';$('li').hidden=st.v=='grid';$('pv').hidden=true;$('mo').hidden=st.v!='grid'||l.length<=st.n;
+if(st.v=='grid'){l.slice(0,st.n).forEach((d,i)=>{if(i%11==4&&F[i/11|0])o.push(foto(F[i/11|0]));o.push(card(d))});$('grid').innerHTML=o.join('')||'<p style="padding:20px">Dafür gibt es noch kein Design.</p>'}
+else $('li').innerHTML='<tbody>'+l.map(d=>`<tr data-id="${d.id}" tabindex="0"><td>${d.id}</td><td>${E(d.n)}</td><td class="o">${E(G[d.g].n)}</td><td class="o">${E(d.t)}</td><td class="o">${d.mm} mm</td></tr>`).join('')+'</tbody>'}
+$('bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='sa')st.art=!st.art;else{st[b.dataset.k]=b.dataset.v;st.n=48}bar();grid()};
+$('bar').onchange=e=>{st.g=e.target.value;grid()};$('mo').onclick=()=>{st.n+=48;grid()};
+$('li').onmouseover=e=>{const r=e.target.closest('tr');if(r){$('pv').hidden=false;$('pv').innerHTML=mock(by[r.dataset.id])}};$('li').onmouseleave=()=>$('pv').hidden=true;$('li').onkeydown=e=>{const r=e.target.closest('tr');if(r&&e.key=='Enter')open(r.dataset.id)};
+document.addEventListener('click',e=>{const c=e.target.closest('[data-id]');if(c)open(c.dataset.id)});
+function view(){const d=cur.d,g=G[cur.g];$('vi').style.background=cur.solo?cur.c:'';if(cur.worn){$('vi').innerHTML=`<img style="width:100%;height:100%;object-fit:cover" src="getragen/${d.id}.jpg" alt="${E(d.n)}, getragen">`;return}
+if(location.protocol=='file:'){$('vi').innerHTML=mock(d).replace('style="','style="width:min(100%,92dvh);aspect-ratio:1;').replace('<img ','<img style="width:min(100%,92dvh)" ');return}
+if(cur.solo){$('vi').innerHTML=d.mono?`<div style="width:min(80%,80dvh);aspect-ratio:1;${mk(d,cur.i,cur.c)}"></div>`:`<img style="width:80%;height:84%;object-fit:contain" src="art/${d.id}.png" alt="">`;return}
+const same=cur.g==d.g||d.full,w=same?d.w:Math.min(d.w0*g.sc,g.sc*.64),h=w*d.r,H=same?h:Math.min(h,g.mh),W=H/d.r,y=same?d.y:g.y0+H/2,x=same?d.x:g.x,S=Math.max(W,H),bw=d.q!=null?S:W,bh=d.q!=null?S:H,p=`left:${(x-bw/2)*100}%;top:${(y-bh/2)*100}%;width:${bw*100}%;height:${bh*100}%`;
+$('vi').innerHTML=`<div class="gm" role="img" aria-label="${E(d.n)} auf ${E(g.n)}" style="--c:${cur.c};--g1:url(teil/${cur.g}_a.png);--h:${lum(cur.c)<.35?.5:.12}"><div class="b"></div>${d.mono?`<div class="a" style="${mk(d,cur.i,cur.c)};${p}"></div>`:`<img class="a" style="object-fit:contain;${p}" src="art/${d.id}.png" alt="">`}<img class="s" src="teil/${cur.g}_s.png" alt=""><img class="h" src="teil/${cur.g}_h.png" alt=""></div>`}
+function info(){const d=cur.d,sw=(o,k)=>Object.entries(o).map(([a,h])=>`<button style="--s:${h}" data-${k}="${h}" aria-pressed="${cur[k].toLowerCase()==h.toLowerCase()}" aria-label="${a}" title="${a}"></button>`).join('');
+$('in').innerHTML=`<h2 id="dn">${E(d.n)}</h2><p style="color:var(--g)">${d.id}</p><p style="margin:14px 0 20px">${E(d.idee)}</p><div class="lb">Teil</div><div class="row">${Object.entries(G).map(([k,v])=>`<button data-g="${k}" aria-pressed="${!cur.solo&&!cur.worn&&cur.g==k}">${v.n}</button>`).join('')}<button data-solo="1" aria-pressed="${!!cur.solo}">Nur Druck</button>${MOC.T.includes(d.id)?`<button data-worn="1" aria-pressed="${!!cur.worn}">Getragen</button>`:''}</div><div class="lb">Stoff</div><div class="row sw">${sw(COL,'c')}</div>${d.mono?`<div class="lb">Druckfarbe</div><div class="row sw">${sw(INK,'i')}</div>`:''}<dl><dt>Druck</dt><dd>${E(d.t)}</dd><dt>Breite</dt><dd>${d.full?'ganze Fläche':'ca. '+d.mm+' mm'}</dd><dt>Ausgangspunkt</dt><dd>${E(d.ref)}</dd></dl><div class="act"><button class="bt f" id="vo" aria-pressed="${!!mine[d.id]}">${mine[d.id]?'♥ Gemerkt':'♡ Gefällt mir'}${n(d.id)?' ('+n(d.id)+')':''}</button><button class="bt" id="nx">Nächstes</button><button class="bt" id="dl" hidden>Motiv laden</button></div><form class="f" id="nf"><label class="lb" for="nt">Notiz</label><textarea id="nt" rows="2" maxlength="600"></textarea><button class="bt" style="justify-self:start">Speichern</button><span id="nm" role="status"></span></form><div id="nl"></div>`;$('dl').hidden=!dls;nl()}
 const item=x=>{const a=document.createElement('div');a.className='no';a.textContent=x.t;const s=document.createElement('small');s.textContent=new Date(x.z).toLocaleDateString('de-DE');a.append(s);return a};
+function nl(){const e=$('nl');if(e&&cur){e.textContent='';notes.filter(x=>x.d==cur.d.id).forEach(x=>e.append(item(x)))}}
 function open(id){const d=by[id];if(!d)return;cur={d,g:d.g,c:d.c,i:d.ink};view();info();if(!$('dlg').open)$('dlg').showModal();$('in').scrollTop=0}
-$('dx').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target==$('dlg'))$('dlg').close()};$('dlg').onclose=()=>{cur=null;grid()};
+$('dx').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{cur=null;grid()};
 let dls=null,busy=Promise.resolve();
+async function file(d){if(d.q==null)return(await fetch('art/'+d.id+'.png')).blob();const i=new Image;i.src='bogen/a'+d.b+'.png';await i.decode();const z=i.width/5,c=document.createElement('canvas');c.width=c.height=z;const x=c.getContext('2d');x.drawImage(i,d.q%5*z,(d.q/5|0)*z,z,z,0,0,z,z);x.globalCompositeOperation='source-in';x.fillStyle=cur.i;x.fillRect(0,0,z,z);return new Promise(r=>c.toBlob(r))}
 $('in').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset;if(s.g||s.c||s.i)cur.worn=0;if(s.g){cur.g=s.g;cur.solo=0}else if(s.solo){cur.solo=1;cur.worn=0}else if(s.worn){cur.worn=1;cur.solo=0}else if(s.c)cur.c=s.c;else if(s.i)cur.i=s.i;
-else if(b.id=='nx'){return open(D[(D.indexOf(cur.d)+1)%D.length].id)}
-else if(b.id=='vo'){const id=cur.d.id;mine={...mine,[id]:!mine[id]};if(uid)votes[uid]=mine;try{localStorage.mocv=JSON.stringify(mine)}catch{};if(db&&uid){const m=mine;busy=busy.then(()=>db.doc('votes/'+uid).set(m)).catch(()=>{const q=$('nm');if(q)q.textContent='Stimme nur auf diesem Gerät gemerkt.'})}}
-else if(b.id=='dl'){try{const r=await fetch('art/'+cur.d.id+'.png');await dls.save({filename:'MOC-'+cur.d.id+'.png',data:await r.blob()})}catch{const q=$('nm');if(q)q.textContent='Nicht gespeichert.'}return}
+else if(b.id=='nx'){const l=list(),i=l.indexOf(cur.d);return open((l[(i+1)%l.length]||D[0]).id)}
+else if(b.id=='vo'){const id=cur.d.id;mine={...mine,[id]:!mine[id]};keep()}
+else if(b.id=='dl'){try{await dls.save({filename:'MOC-'+cur.d.id+'.png',data:await file(cur.d)})}catch{const q=$('nm');if(q)q.textContent='Nicht gespeichert.'}return}
 else return;const t=$('in').scrollTop;view();info();$('in').scrollTop=t};
 const save=async(c,o,m)=>{if(!db){m.textContent='Speichern geht nur auf der geteilten Claude-Seite, wenn du angemeldet bist.';return false}try{await db.collection(c).add(o);m.textContent='Gespeichert.';return true}catch{m.textContent='Nicht gespeichert. Dir fehlt vermutlich das Recht zum Mitwirken.';return false}};
 $('in').addEventListener('submit',async e=>{e.preventDefault();const t=$('nt'),v=t.value.trim();if(v&&await save('notizen',{d:cur.d.id,t:v,z:Date.now()},$('nm')))t.value=''});
 $('idee').onsubmit=async e=>{e.preventDefault();const v=$('itx').value.trim();if(v&&await save('ideen',{t:v,z:Date.now()},$('imsg')))$('itx').value=''};
-bar();grid();
-$('sl').innerHTML=MOC.T.map(i=>`<button data-id="${i}"><img loading="lazy" src="getragen/${i}.jpg" alt="${E(by[i].n)}, getragen"><b>${E(by[i].n)}</b></button>`).join('');$('sl1').onclick=()=>$('sl').scrollBy({left:-362,behavior:'smooth'});$('sl2').onclick=()=>$('sl').scrollBy({left:362,behavior:'smooth'});
-$('lg').innerHTML=D.filter(d=>d.k=='logo').slice(0,10).map((d,i)=>`<button data-id="${d.id}" aria-label="${E(d.n)}" style="--m:url(art/${d.id}_mask.png);${['background:#B8281C;color:#EFEBE1','background:#17130F;color:#EFEBE1','background:#fff;color:#4B1620','background:#1F3A2D;color:#EFEBE1','background:#CDBB98;color:#1D2A3F','background:#fff;color:#17130F','background:#D9A227;color:#1F3A2D','background:#17130F;color:#EFEBE1','background:#2140A8;color:#EFEBE1','background:#fff;color:#2140A8'][i]}"><i></i></button>`).join('');
-$('pal').innerHTML=[['Ziegelrot','#B8281C',1],['Knochen','#EFEBE1'],['Schwarz','#17130F',1],['Kobalt','#2140A8',1],['Sand','#CDBB98'],['Flasche','#1F3A2D',1]].map(([a,h,d])=>`<span style="background:${h};color:${d?'#fff':'#17130F'}">${a}<br>${h}</span>`).join('');
-$('br').innerHTML=B.map(b=>`<div class="br"><h3><a href="${b.u}">${b.n}</a><small>${b.s}</small></h3><div><strong>Gesehen</strong>${b.a}</div><div><strong>Nehmen wir mit</strong>${b.b}</div><div><strong>Lassen wir dort</strong>${b.c}</div></div>`).join('');
-$('dg').innerHTML=DROP.map(i=>card(by[i])).join('');
+const S=['shop','getragen','duell','marke','recherche','mitmachen'];function route(){const h=S.includes(location.hash.slice(1))?location.hash.slice(1):'shop';S.forEach(s=>$(s).hidden=s!=h);document.querySelectorAll('.top nav a').forEach(a=>a.getAttribute('href')=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));const a=document.querySelector('.top [aria-current]'),v=a.parentElement;v.scrollLeft=a.offsetLeft-v.offsetLeft-20;scrollTo(0,0)}addEventListener('hashchange',route);route();
+bar();grid();$('cnt').textContent=D.length+' Entwürfe';const tick=()=>$('uhr').textContent=new Date().toLocaleString('de-DE',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});tick();setInterval(tick,30000);
+$('tg').innerHTML=MOC.T.map(foto).join('');
+$('lg').innerHTML=D.filter(d=>d.k=='logo').map(d=>`<button data-id="${d.id}" aria-label="${E(d.n)}"><span style="${mk(d,'#111111','#ffffff')}"></span></button>`).join('');
+$('pal').innerHTML=[['Ziegelrot','#B8281C',1],['Knochen','#EFEBE1'],['Schwarz','#17130F',1],['Marine','#1D2A3F',1],['Sand','#CDBB98'],['Himmel','#BFD7E6']].map(([a,h,d])=>`<span style="background:${h};color:${d?'#fff':'#111'}">${a}<br>${h}</span>`).join('');
+$('br').innerHTML=B.map(b=>`<div class="br"><div><a href="${b.u}">${b.n}</a><small>${b.s}</small></div><div><small>Gesehen</small>${b.a}</div><div><small>Nehmen wir mit</small>${b.b}</div><div><small>Lassen wir dort</small>${b.c}</div></div>`).join('');
 // Duell: lernt Gewichte aus Paarvergleichen (logistische Regression), fragt dort nach, wo es unsicher ist
-const LL=['hell','dunkel'],ft=d=>{const l=lum(d.c)<.4,o=['Thema: '+KAP[d.k].n,'Stoff: '+(l?'dunkel':'hell'),'Druck: '+(d.mono?'einfarbig':'mehrfarbig')];if(d.mono)o.push('Druckfarbe: '+(Object.entries(INK).find(x=>x[1].toLowerCase()==d.ink.toLowerCase())?.[0]||'Sonderfarbe'));o.push('Format: '+(d.full||d.r<.35?'Fläche und Saum':d.mm<150?'klein':'groß'));return o};
-const F=Object.fromEntries(D.map(d=>[d.id,ft(d)]));let W={},pr=[],seen=[];
+const ft=d=>{const l=lum(d.c)<.4,o=['Thema: '+KAP[d.k].n,'Stoff: '+(l?'dunkel':'hell'),'Druck: '+(d.mono?'einfarbig':'mehrfarbig')];if(d.mono)o.push('Druckfarbe: '+(Object.entries(INK).find(x=>x[1].toLowerCase()==d.ink.toLowerCase())?.[0]||'Sonderfarbe'));o.push('Format: '+(d.full||d.r<.35?'Fläche und Saum':d.mm<150?'klein':'groß'));return o};
+const P0=D.filter(d=>!d.arc),F=Object.fromEntries(D.map(d=>[d.id,ft(d)]));let W={},pr=[],seen=[];
 const sc=id=>F[id].reduce((a,f)=>a+(W[f]||0),0)+(W['#'+id]||0),pb=(a,b)=>1/(1+Math.exp(sc(b)-sc(a)));
 function learn(){W={};const all=Object.entries(votes).filter(([k])=>k!=uid).flatMap(([,v])=>Array.isArray(v._d)?v._d:[]).concat(mine._d||[]);for(let r=0;r<12;r++)for(const x of all){const [a,b]=String(x).split('>');if(!by[a]||!by[b])continue;const g=.22*(1-pb(a,b));for(const f of F[a])W[f]=(W[f]||0)+g;for(const f of F[b])W[f]=(W[f]||0)-g;W['#'+a]=(W['#'+a]||0)+g;W['#'+b]=(W['#'+b]||0)-g}return all.length}
-function pair(){let best,bs=-1;for(let i=0;i<40;i++){const a=D[Math.random()*D.length|0].id,b=D[Math.random()*D.length|0].id;if(a==b||seen.includes(a)||seen.includes(b))continue;const p=pb(a,b),v=1-Math.abs(p-.5)*2+Math.random()*.35;if(v>bs){bs=v;best=[a,b]}}pr=best||[D[0].id,D[1].id];seen=[...seen,...pr].slice(-16);$('vs').innerHTML=pr.map((i,n)=>`<button data-w="${n}"><img src="mock/${i}.jpg" alt=""><b>${E(by[i].n)}</b></button>`).join('')}
-function taste(){const n=learn();$('dt').textContent=n<8?`Noch ${8-n} Duelle bis zum ersten Ergebnis`:`Euer Geschmack nach ${n} Duellen`;const l=Object.entries(W).filter(x=>x[0][0]!='#'&&x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,5),m=l[0]?.[1]||1;$('tb').innerHTML=n<8?'':l.map(([k,v])=>`<div><span>${E(k)}</span><i style="--v:${Math.max(8,v/m*100)}%"></i></div>`).join('');$('t3').innerHTML=n<8?'':[...D].sort((a,b)=>sc(b.id)-sc(a.id)).slice(0,6).map(d=>`<button data-id="${d.id}" aria-label="${E(d.n)}"><img src="mock/${d.id}.jpg" alt=""></button>`).join('')}
+function pair(){let best,bs=-1;for(let i=0;i<40;i++){const a=P0[Math.random()*P0.length|0].id,b=P0[Math.random()*P0.length|0].id;if(a==b||seen.includes(a)||seen.includes(b))continue;const p=pb(a,b),v=1-Math.abs(p-.5)*2+Math.random()*.35;if(v>bs){bs=v;best=[a,b]}}pr=best||[P0[0].id,P0[1].id];seen=[...seen,...pr].slice(-16);$('vs').innerHTML=pr.map((i,n)=>`<button data-w="${n}">${mock(by[i])}<b>${E(by[i].n)}</b></button>`).join('')}
+function taste(){const n=learn();$('dt').textContent=n<8?`Noch ${8-n} Duelle bis zum ersten Ergebnis`:`Euer Geschmack nach ${n} Duellen`;const l=Object.entries(W).filter(x=>x[0][0]!='#'&&x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,5),m=l[0]?.[1]||1;$('tb').innerHTML=n<8?'':l.map(([k,v])=>`<div><span>${E(k)}</span><i style="--v:${Math.max(8,v/m*100)}%"></i></div>`).join('');$('t3').innerHTML=n<8?'':[...P0].sort((a,b)=>sc(b.id)-sc(a.id)).slice(0,6).map(d=>`<button data-id="${d.id}" aria-label="${E(d.n)}">${mock(d)}</button>`).join('')}
 const keep=()=>{if(uid)votes[uid]=mine;try{localStorage.mocv=JSON.stringify(mine)}catch{}if(db&&uid){const m=mine;busy=busy.then(()=>db.doc('votes/'+uid).set(m)).catch(()=>{})}};
 $('vs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const w=+b.dataset.w;mine={...mine,_d:[...(mine._d||[]),pr[w]+'>'+pr[1-w]].slice(-400)};keep();taste();pair()};$('sk').onclick=pair;taste();pair();
+
 (async()=>{if(!window.claude?.use)return;claude.use('downloads').then(x=>{dls=x;if($('dl'))$('dl').hidden=!x});const u=await claude.use('user');db=await claude.use('db');if(!db)return;const id=await u?.id?.();
 db.collection('votes').onSnapshot(s=>{votes=Object.fromEntries(s.docs.map(x=>[x.id,x.data()]));if(id){uid=id;if(votes[id])mine={...votes[id]}}taste();if(!cur)grid()},()=>{});
 db.collection('notizen').orderBy('z','desc').limit(300).onSnapshot(s=>{notes=s.docs.map(x=>x.data());nl()},()=>{});
-db.collection('ideen').orderBy('z','desc').limit(60).onSnapshot(s=>{ideas=s.docs.map(x=>x.data());if(ideas.length){$('ideen').textContent='';ideas.forEach(x=>$('ideen').append(item(x)))}},()=>{})})();
+db.collection('ideen').orderBy('z','desc').limit(60).onSnapshot(s=>{ideas=s.docs.map(x=>x.data());$('ideen').textContent='';ideas.forEach(x=>$('ideen').append(item(x)))},()=>{})})();
 }</script></body></html>

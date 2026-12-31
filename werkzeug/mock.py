@@ -33,7 +33,7 @@ def geo(d,k,r,same=True):
     if d[0] in OV and k==d[3]: return OV[d[0]](r)
     if d[0] in('Z01','Z03') and k=='teef': y=.33; dx=.115
     return w,h,x+dx,y
-def comp(d,p,k,bg=(236,234,229)):
+def comp(d,p,k,bg=(243,243,241)):
     al,sh,hi=p; base=np.ones((1200,1200,3),'float32')*rgb(d[4]); im=Image.open(B+f'out/print/{d[0]}.png'); w,h,x,y=geo(d,k,im.height/im.width)
     im=im.resize((max(1,int(w*1200)),max(1,int(h*1200))),Image.LANCZOS); o=Image.new('RGBA',(1200,1200),(0,0,0,0)); o.paste(im,(int(x*1200-im.width/2),int(y*1200-im.height/2)))
     o=np.asarray(o).astype('float32')/255; a=o[...,3:]*.96; base=base*(1-a)+o[...,:3]*a

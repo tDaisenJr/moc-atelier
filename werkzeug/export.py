@@ -17,6 +17,12 @@ dict(n='Rhude',u='https://rh-ude.com/',s='Startseite, T-Shirts, Kollektion No Ma
 dict(n='Denim Tears',u='https://denimtears.com/',s='Startseite, Oberteile, Geschichten',a='Ein Motiv, der Baumwollkranz, auf allem: gedruckt, geprägt, gewebt, auf Leder und Daune. Dahinter steht eine ernste Geschichte.',b='Ein Motiv in vielen Techniken durchziehen. Der Falke taugt für Druck, Stick, Prägung und Webetikett.',c='Den Kranz und die Symbolik. Die gehören zu einer anderen Geschichte.'),
 dict(n='Born X Raised',u='https://www.bornxraised.com/',s='Startseite, T-Shirts, Holiday 2026',a='Schriftzug-Bögen, sogenannte Rocker, in vielen Schriften. T-Shirts meist ab 50 $, daneben Vasen des Künstlers Sayre Gomez für 1.350 $.',b='Der Bogen über den Schultern, siehe Z08. Dazu ein teures Kunststück neben günstigen Shirts.',c='Sportlizenzen und Stadtteil-Codes aus Los Angeles.'),
 dict(n='Sporty & Rich',u='https://sportyandrich.com/',s='Startseite, Neuheiten',a='Derselbe Name in mehreren Schriftbildern: Bold, Serif, Signature. Viel Vereinslook, kaum Bilder.',b='Ein Name, drei feste Schriftzüge für verschiedene Zwecke: Siegel, Kursive, Stempel.',c='Wellness-Sprüche.')]
+# Runde drei vorne anstellen, Tusche und Schrift gemischt; alte Bildkapitel ins Archiv
+KAP={'spot':dict(n='Tusche',t='Handgezogene Striche, eine Farbe, ein trockener Satz. Die Linie eurer sechs Favoriten.'),'typo':dict(n='Schrift',t='Nur Schrift: Fraktur, Hausschrift, Schreibmaschine, Schablone.'),**KAP}
+for o in out: o['arc']=o['k'] in('plate','comic','noir')
+r3=json.load(open(B+'runde3.json')); a=[o for o in r3 if o['k']=='spot']; b=[o for o in r3 if o['k']=='typo']; mix=[]
+while a or b: mix+=a[:3]+b[:2]; a=a[3:]; b=b[2:]
+out=mix+out; FAV=['R01','R03','Z08','Z10','R04','R05']
 json.dump(out,open(B+'designs.json','w'),ensure_ascii=False,indent=1)
-open(B+'site/daten.js','w').write('const MOC='+json.dumps(dict(T=[d[0] for d in D if os.path.exists(B+f'site/getragen/{d[0]}.jpg')],D=out,G=GG,B=R,KAP=KAP),ensure_ascii=False,indent=0)+';')
-print(len(out),{o['k'] for o in out},out[0])
+open(B+'site/daten.js','w').write('const MOC='+json.dumps(dict(FAV=FAV,T=[d[0] for d in D if os.path.exists(B+f'site/getragen/{d[0]}.jpg')],D=out,G=GG,B=R,KAP=KAP),ensure_ascii=False,indent=0)+';')
+print(len(out),{o['k'] for o in out})

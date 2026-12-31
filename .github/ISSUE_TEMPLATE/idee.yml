@@ -1,0 +1,14 @@
+name: Idee
+description: Neues Motiv, neuer Text oder neues Teil
+title: "Idee: "
+body:
+  - type: textarea
+    id: idee
+    attributes: {label: "Was siehst du vor dir?"}
+    validations: {required: true}
+  - type: input
+    id: design
+    attributes: {label: "Bezug auf ein Design", placeholder: "Zum Beispiel R03"}
+  - type: input
+    id: teil
+    attributes: {label: "Auf welchem Teil?"}

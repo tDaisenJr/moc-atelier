@@ -4,6 +4,36 @@ Breiten sind Vorschläge für ein Shirt mit rund 600 mm Brustbreite.
 
 | Nr. | Name | Teil | Stoff | Druckfarbe | Breite | Technik |
 |---|---|---|---|---|---|---|
+|K01|Rückgrat|Longsleeve Rücken|`#EFEBE1`|`#B8281C`|48 mm|Siebdruck, 1 Farbe|
+|K02|Ring 454|T-Shirt Rücken|`#141414`|`#EFEBE1`|240 mm|Siebdruck, 1 Farbe|
+|K03|M.O.C.|T-Shirt vorne|`#EFEBE1`|`#17130F`|80 mm|Siebdruck, 1 Farbe|
+|K04|Culture|Longsleeve Rücken|`#141414`|`#EFEBE1`|44 mm|Siebdruck, 1 Farbe|
+|K05|Gekippt|Longsleeve Rücken|`#EFEBE1`|`#17130F`|46 mm|Siebdruck, 1 Farbe|
+|K06|Vier Fünf Vier|Arbeitsjacke Rücken|`#1D2A3F`|`#EFEBE1`|52 mm|Siebdruck, 1 Farbe|
+|K07|Offshore|Hoodie vorne|`#80807E`|`#EFEBE1`|150 mm|Siebdruck, 1 Farbe|
+|K08|Nackenbogen|Hoodie Rücken|`#141414`|`#EFEBE1`|210 mm|Siebdruck, 1 Farbe|
+|K09|Beinnummer|Badehose|`#8E3A2E`|`#EFEBE1`|62 mm|Siebdruck, 1 Farbe|
+|K10|Handtuch M O C|Tote Bag|`#EFEBE1`|`#B8281C`|90 mm|Siebdruck, 1 Farbe|
+|K11|Gentlemen at Sea|T-Shirt Rücken|`#141414`|`#EFEBE1`|230 mm|Siebdruck, 1 Farbe|
+|K12|Drei Zeilen|Tote Bag|`#EFEBE1`|`#17130F`|130 mm|Siebdruck, 1 Farbe|
+|K13|Das M|Cap|`#8E3A2E`|`#EFEBE1`|34 mm|Stick|
+|K14|Horizont|Hoodie Rücken|`#EFEBE1`|`#17130F`|300 mm|Siebdruck, 1 Farbe|
+|K15|Karawane|T-Shirt Rücken|`#8E3A2E`|`#EFEBE1`|150 mm|Siebdruck, 1 Farbe|
+|K16|Land is temporary|Longsleeve Rücken|`#EFEBE1`|`#B8281C`|26 mm|Siebdruck, 1 Farbe|
+|K17|Kompass|Hoodie Rücken|`#EFEBE1`|`#1D2A3F`|230 mm|Siebdruck, 1 Farbe|
+|K18|Briefkopf|T-Shirt Rücken|`#EFEBE1`|`#17130F`|130 mm|Siebdruck, 1 Farbe|
+|K19|Endlos|Longsleeve Rücken|`#141414`|`#B8281C`|34 mm|Siebdruck, 1 Farbe|
+|K20|Großes O|Tote Bag|`#EFEBE1`|`#B8281C`|110 mm|Siebdruck, 1 Farbe|
+|K21|Anno 454|T-Shirt Rücken|`#8E3A2E`|`#EFEBE1`|120 mm|Siebdruck, 1 Farbe|
+|K22|M O C, stehend|Longsleeve Rücken|`#EFEBE1`|`#17130F`|62 mm|Siebdruck, 1 Farbe|
+|K23|Marlin im Ring|T-Shirt Rücken|`#141414`|`#EFEBE1`|230 mm|Siebdruck, 1 Farbe|
+|K24|Nowhere|T-Shirt Rücken|`#EFEBE1`|`#B8281C`|130 mm|Siebdruck, 1 Farbe|
+|K25|Zahlenkolonne|Hoodie Rücken|`#141414`|`#EFEBE1`|34 mm|Siebdruck, 1 Farbe|
+|K26|Ruderer|Arbeitsjacke Rücken|`#1D2A3F`|`#EFEBE1`|120 mm|Siebdruck, 1 Farbe|
+|K27|Land, leise|T-Shirt vorne|`#EFEBE1`|`#B8281C`|88 mm|Siebdruck, 1 Farbe|
+|K28|M.O.C. Cap|Cap|`#8E3A2E`|`#EFEBE1`|62 mm|Stick|
+|K29|Hoher Bogen|T-Shirt Rücken|`#141414`|`#EFEBE1`|230 mm|Siebdruck, 1 Farbe|
+|K30|Siegel|Hoodie vorne|`#80807E`|`#17130F`|110 mm|Siebdruck, 1 Farbe|
 |D01|Feierabend im Sattel|T-Shirt Rücken|`#EFEBE1`|`#B8281C`|370 mm|Siebdruck, 1 Farbe|
 |D02|Falscher Strand|Longsleeve Rücken|`#CDBB98`|`#17130F`|340 mm|Siebdruck, 1 Farbe|
 |D03|Zwei leere Sättel|T-Shirt Rücken|`#17130F`|`#EFEBE1`|380 mm|Siebdruck, 1 Farbe|

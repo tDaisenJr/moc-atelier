@@ -1,14 +1,32 @@
-![Stücke aus Runde drei](docs/titel.jpg)
+![Vier Stücke aus der Kollektion Rückgrat](docs/titel.jpg)
 
 # MOC Atelier
 
-Second Brain für Men of Culture Offshore: 160 Designs, Logos, Recherche und Druckdaten.
+Second Brain für Men of Culture Offshore: 190 Designs, Logos, Recherche und Druckdaten.
 
-**[Alle Designs](#die-160-designs)** | **[Recherche](docs/recherche.md)** | **[Marke](docs/marke.md)** | **[Mitmachen](CONTRIBUTING.md)** | **[Idee schicken](https://github.com/tDaisenJr/moc-atelier/issues/new?template=idee.yml)**
+**[Alle Designs](#die-190-designs)** | **[Recherche](docs/recherche.md)** | **[Marke](docs/marke.md)** | **[Mitmachen](CONTRIBUTING.md)** | **[Idee schicken](https://github.com/tDaisenJr/moc-atelier/issues/new?template=idee.yml)**
 
 Zum Blättern `index.html` im Browser öffnen. Für Umfärben und andere Teile braucht der Browser einen kleinen Server: im Projektordner `python3 -m http.server` starten und `localhost:8000` öffnen. Gemeinsame Stimmen und Notizen gibt es nur auf der geteilten Claude-Seite.
 
-## Die 160 Designs
+## Die 190 Designs
+
+### Kollektion Rückgrat
+
+30 Teile, nur Schrift, klein gesetzt. Vorlagen waren T05, T01 und T03. Die Fotos liegen in `koll/`, die Druckmotive in `druck/K01` bis `K30`.
+
+|<img src="koll/K01.jpg" width="170">|<img src="koll/K02.jpg" width="170">|<img src="koll/K03.jpg" width="170">|<img src="koll/K04.jpg" width="170">|<img src="koll/K05.jpg" width="170">|
+|---|---|---|---|---|
+|**Rückgrat**<br>K01|**Ring 454**<br>K02|**M.O.C.**<br>K03|**Culture**<br>K04|**Gekippt**<br>K05|
+|<img src="koll/K06.jpg" width="170">|<img src="koll/K07.jpg" width="170">|<img src="koll/K08.jpg" width="170">|<img src="koll/K09.jpg" width="170">|<img src="koll/K10.jpg" width="170">|
+|**Vier Fünf Vier**<br>K06|**Offshore**<br>K07|**Nackenbogen**<br>K08|**Beinnummer**<br>K09|**Handtuch M O C**<br>K10|
+|<img src="koll/K11.jpg" width="170">|<img src="koll/K12.jpg" width="170">|<img src="koll/K13.jpg" width="170">|<img src="koll/K14.jpg" width="170">|<img src="koll/K15.jpg" width="170">|
+|**Gentlemen at Sea**<br>K11|**Drei Zeilen**<br>K12|**Das M**<br>K13|**Horizont**<br>K14|**Karawane**<br>K15|
+|<img src="koll/K16.jpg" width="170">|<img src="koll/K17.jpg" width="170">|<img src="koll/K18.jpg" width="170">|<img src="koll/K19.jpg" width="170">|<img src="koll/K20.jpg" width="170">|
+|**Land is temporary**<br>K16|**Kompass**<br>K17|**Briefkopf**<br>K18|**Endlos**<br>K19|**Großes O**<br>K20|
+|<img src="koll/K21.jpg" width="170">|<img src="koll/K22.jpg" width="170">|<img src="koll/K23.jpg" width="170">|<img src="koll/K24.jpg" width="170">|<img src="koll/K25.jpg" width="170">|
+|**Anno 454**<br>K21|**M O C, stehend**<br>K22|**Marlin im Ring**<br>K23|**Nowhere**<br>K24|**Zahlenkolonne**<br>K25|
+|<img src="koll/K26.jpg" width="170">|<img src="koll/K27.jpg" width="170">|<img src="koll/K28.jpg" width="170">|<img src="koll/K29.jpg" width="170">|<img src="koll/K30.jpg" width="170">|
+|**Ruderer**<br>K26|**Land, leise**<br>K27|**M.O.C. Cap**<br>K28|**Hoher Bogen**<br>K29|**Siegel**<br>K30|
 
 ### Eure Favoriten
 
@@ -142,6 +160,7 @@ Der Pokertisch als Serie. Schwarz bleibt offen, der Stoff ist die Nacht.
 | `vektor/` | Einfarbige Motive als SVG |
 | `mock/` | Motive auf dem Kleidungsstück |
 | `getragen/` | 16 Kampagnenbilder mit erfundenen Models |
+| `koll/` | Fotos der Kollektion Rückgrat |
 | `bogen/` | Sammelbilder von Runde drei für die Galerie |
 | `quelle/` | Tuschebögen, aus denen Runde drei geschnitten ist |
 | `teil/` | Leere Kleidungsstücke für die Galerie |

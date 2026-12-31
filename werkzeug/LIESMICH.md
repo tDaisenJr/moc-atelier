@@ -18,6 +18,14 @@ Zwei Dinge liegen nicht im Projekt:
 
 Zeichnung und Text ausprobieren geht auch ohne die Fotos: `from spots import make; make('uni',[(207,1)],'Home office').save('test.png')`
 
+## Kollektion Rückgrat (K)
+
+| Skript | Aufgabe |
+|---|---|
+| `koll_art.py` | setzt die 30 Schriftmotive, Ausgabe nach `out/k/` |
+| `koll_d.py` | Liste mit Name, Szene, Druckfarbe, Breite und Idee |
+| `koll.py` | legt die Motive in die leeren Fotos aus `quelle/kollektion/`, mit Falten, Licht und Webstruktur |
+
 ## Runde eins und zwei
 
 `build.py` erzeugt Druckmotive, `mock.py` setzt sie auf die Teile, `export.py` schreibt die Daten der Galerie. Ergebnisse aus `site/` danach in den Hauptordner kopieren.

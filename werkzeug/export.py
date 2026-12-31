@@ -18,11 +18,24 @@ dict(n='Denim Tears',u='https://denimtears.com/',s='Startseite, Oberteile, Gesch
 dict(n='Born X Raised',u='https://www.bornxraised.com/',s='Startseite, T-Shirts, Holiday 2026',a='Schriftzug-Bögen, sogenannte Rocker, in vielen Schriften. T-Shirts meist ab 50 $, daneben Vasen des Künstlers Sayre Gomez für 1.350 $.',b='Der Bogen über den Schultern, siehe Z08. Dazu ein teures Kunststück neben günstigen Shirts.',c='Sportlizenzen und Stadtteil-Codes aus Los Angeles.'),
 dict(n='Sporty & Rich',u='https://sportyandrich.com/',s='Startseite, Neuheiten',a='Derselbe Name in mehreren Schriftbildern: Bold, Serif, Signature. Viel Vereinslook, kaum Bilder.',b='Ein Name, drei feste Schriftzüge für verschiedene Zwecke: Siegel, Kursive, Stempel.',c='Wellness-Sprüche.')]
 # Runde drei vorne anstellen, Tusche und Schrift gemischt; alte Bildkapitel ins Archiv
-KAP={'spot':dict(n='Tusche',t='Handgezogene Striche, eine Farbe, ein trockener Satz. Die Linie eurer sechs Favoriten.'),'typo':dict(n='Schrift',t='Nur Schrift: Fraktur, Hausschrift, Schreibmaschine, Schablone.'),**KAP}
+from koll_d import KD
+TN={'ls':'Longsleeve','tee':'T-Shirt','teef':'T-Shirt','hood':'Hoodie','hoodf':'Hoodie','jacket':'Arbeitsjacke','shorts':'Badehose','towel':'Handtuch','tote':'Tote Bag','cap':'Cap'}
+kd=[]; AB=[Image.new('L',(3200,3200),0) for _ in range(2)]
+for i,(id,n,sz,ink,art,mm,g,c,idee) in enumerate(KD):
+    ink={'#C23A2A':'#B8281C','#A8281C':'#B8281C','#EDE8DC':'#EFEBE1','#1A1714':'#17130F','#22304A':'#1D2A3F'}.get(ink,ink); c={'#17130F':'#141414'}.get(c,c)
+    a=Image.open(B+f'out/k/{id}.png').convert('L'); g2='tote' if g=='towel' else g; _,_,sc,x,y0,mh=G[g2]; sc=.8 if g2=='tote' else sc
+    w=mm/{'cap':330,'tote':400 if g=='tote' else 700}.get(g2,600)*sc; h=w*a.height/a.width; y=y0+h/2
+    if g=='teef': x+=.115; y=.35
+    if g=='cap': y=y0+.085
+    t=a.copy(); t.thumbnail((632,632),Image.LANCZOS); q=i%25; AB[i//25].paste(t,(q%5*640+(640-t.width)//2,q//5*640+(640-t.height)//2))
+    kd.append(dict(id=id,n=n,g=g2,teil=TN[g],c=c,ink=ink,w=round(w,4),y=round(y,4),x=round(x,4),r=round(a.height/a.width,4),k='koll',mono=True,t='Stick' if art=='stick' else 'Siebdruck, 1 Farbe',idee=idee,ref='Rückgrat T05, Dreiteiler T01, M.O.C. T03',mm=mm,inv=False,full=False,w0=round(min(w/sc,.64),4),b=4+i//25,q=q,arc=False))
+for b,x in enumerate(AB):
+    x=x.crop((0,0,3200,3200)); z=Image.new('RGBA',x.size,(0,0,0,255)); z.putalpha(x.point(lambda v:v//17*17)); z.quantize(16,method=2).save(B+f'site/bogen/a{4+b}.png',optimize=True)
+KAP={'koll':dict(n='Rückgrat',t='Kollektion aus 30 Teilen, nur Schrift, klein gesetzt.'),'spot':dict(n='Tusche',t='Rauer Tuschestrich, eine Farbe, ein trockener Satz. Die Linie eurer sechs Favoriten.'),'typo':dict(n='Schrift',t='Nur Schrift: Fraktur, Hausschrift, Schreibmaschine, Schablone.'),**KAP}
 for o in out: o['arc']=o['k'] in('plate','comic','noir')
 r3=json.load(open(B+'runde3.json')); a=[o for o in r3 if o['k']=='spot']; b=[o for o in r3 if o['k']=='typo']; mix=[]
 while a or b: mix+=a[:3]+b[:2]; a=a[3:]; b=b[2:]
-out=mix+out; FAV=['R01','R03','Z08','Z10','R04','R05']
+out=kd+mix+out; FAV=['R01','R03','Z08','Z10','R04','R05']
 json.dump(out,open(B+'designs.json','w'),ensure_ascii=False,indent=1)
 open(B+'site/daten.js','w').write('const MOC='+json.dumps(dict(FAV=FAV,T=[d[0] for d in D if os.path.exists(B+f'site/getragen/{d[0]}.jpg')],D=out,G=GG,B=R,KAP=KAP),ensure_ascii=False,indent=0)+';')
 print(len(out),{o['k'] for o in out})

@@ -2,10 +2,6 @@
 
 Damit lässt sich jedes Motiv im selben Stil weiterentwickeln.
 
-## Z01 Haubenfalke
-
-One-colour screen print artwork, brick red ink on pure flat white background. Crude confident hand-inked dry brush drawing, thick uneven strokes, ragged edges, scratchy gaps inside the solids, few details, strong readable silhouette, faceless, large empty white areas. Flat ink only, no grey, no shading, no paper texture, no text, no letters. Whole artwork visible, centered, wide white margin. Subject: a falcon head in profile wearing a small tasselled hood, inside a rough hand-drawn circle
-
 ## Z02 Hornanker
 
 One-colour screen print artwork, brick red ink on pure flat white background. Crude confident hand-inked dry brush drawing, thick uneven strokes, ragged edges, scratchy gaps inside the solids, few details, strong readable silhouette, faceless, large empty white areas. Flat ink only, no grey, no shading, no paper texture, no text, no letters. Whole artwork visible, centered, wide white margin. Subject: a ship anchor whose crossbar is a pair of long bull horns, rope looped once around the shaft, emblem
@@ -66,7 +62,7 @@ One-colour engraved screen print artwork, dark green ink on pure flat white back
 
 Vintage European adventure comic illustration in a full-bleed frame, clean even black outlines, flat muted colours, sunlit, detailed scenery, wide composition, no text, no letters, no speech bubbles, original character: an extremely tall gaunt lanky bald old man with a long hooked nose, open white linen shirt, navy striped swim shorts, bare feet, cigarette in the corner of his mouth. Scene: he runs along a harbour pier carrying a golden vase while three angry waiters chase him, white yachts behind
 
-## A02 Rote Seeplane
+## A02 Rotes Wasserflugzeug
 
 Vintage European adventure comic illustration in a full-bleed frame, clean even black outlines, flat muted colours, sunlit, detailed scenery, wide composition, no text, no letters, no speech bubbles, original character: an extremely tall gaunt lanky bald old man with a long hooked nose, open white linen shirt, navy striped swim shorts, bare feet, cigarette in the corner of his mouth. Scene: he stands on the wing of a red seaplane landed in a turquoise lagoon, looking through binoculars, cliffs behind
 
@@ -177,4 +173,36 @@ Studio product photo, blank unprinted pure white garment, perfectly front-on and
 ## G09 Kleidungsstück
 
 Studio product photo, blank unprinted pure white garment, perfectly front-on and symmetrical, soft natural fabric folds, even light, isolated on a solid pure black background, no logo, no label, no person, no hanger, whole item visible with margin: boxy canvas work jacket laid flat, back view, collar visible
+
+## V03 Rückgrat
+
+One-colour screen print artwork, brick red ink on pure flat white background. Crude confident hand-inked dry brush drawing, thick uneven strokes, ragged edges, scratchy gaps inside the solids, few details, strong readable silhouette, faceless, large empty white areas. Flat ink only, no grey, no shading, no paper texture, no text, no letters. Whole artwork visible, centered, wide white margin. Subject: one very long snake descending in loose vertical curves from top to bottom, scales as dry brush marks, a small lit cigarette in its mouth, extremely tall and narrow composition
+
+## V04 Karawane am Saum
+
+One-colour screen print artwork, brick red ink on pure flat white background. Crude confident hand-inked dry brush drawing, thick uneven strokes, ragged edges, scratchy gaps inside the solids, few details, strong readable silhouette, faceless, large empty white areas. Flat ink only, no grey, no shading, no paper texture, no text, no letters. Whole artwork visible, centered, wide white margin. Subject: an extremely wide thin frieze: an endless caravan walking left in one row, camels, a man in swim shorts carrying an anchor, a horse, two men carrying a small boat on their shoulders, a goat, a falconer, all on one ground line
+
+## V05 Der König der Badehose
+
+One-colour engraved screen print artwork, dark ink on pure flat white background, crisp solid ink lines and hatching, no grey wash, no text, no letters, no numbers. Whole artwork visible, centered, white margin. A playing card king without any letters, mirrored top and bottom like a court card: a gaunt bald old man with a long hooked nose wearing a crown and an open shirt, holding a fishing rod like a sceptre, a falcon on his shoulder, ornate card frame, small anchor symbols in the corners.
+
+## V06 Seekarte der Bucht
+
+One-colour engraved screen print artwork, dark ink on pure flat white background, crisp solid ink lines and hatching, no grey wash, no text, no letters, no numbers. Whole artwork visible, centered, white margin. Antique nautical chart of an invented bay: coastline with tiny mountains, depth contour lines, compass rose, dotted sailing route, a sea serpent, a sinking camel, palm islands, a double line chart border.
+
+## V07 Neun Streichhölzer
+
+Flat vintage screen print in exactly three inks brick red, cobalt blue and black on cream paper, rough misregistered printing, crude confident brush drawing, no text, no letters. A sheet of nine different vintage matchbox label pictures in a three by three grid with cream gaps: a falcon, a camel, a speedboat, a smoking hand, a rearing horse, an octopus, a palm with snake, a deck of cards, a diving helmet.
+
+## V08 Zigarrenkiste
+
+One-colour engraved screen print artwork, dark ink on pure flat white background, crisp solid ink lines and hatching, no grey wash, no text, no letters, no numbers. Whole artwork visible, centered, white margin. An ornate cigar box label without lettering: empty curved ribbon banner on top, in the middle a reclining bald gaunt man in swim shorts on a lion skin smoking, harbour with sailing ships on the left, desert tents on the right, coins and tobacco leaves in the frame.
+
+## V09 Patent Kamel
+
+One-colour engraved screen print artwork, dark ink on pure flat white background, crisp solid ink lines and hatching, no grey wash, no text, no letters, no numbers. Whole artwork visible, centered, white margin. Technical patent drawing of a mechanical camel seen from the side, cutaway showing an outboard boat engine, fuel tank, leather seat and propeller at the rear, thin leader lines without labels, precise drafting.
+
+## V10 Sechs Briefmarken
+
+Flat vintage screen print in exactly three inks brick red, cobalt blue and black on cream paper, rough misregistered printing, crude confident brush drawing, no text, no letters. A block of six postage stamps with perforated edges, each with a different picture: speedboat jumping a wave, falcon, camel with flag, diver on a seahorse, pelican with chess piece, man asleep in a hammock.
 

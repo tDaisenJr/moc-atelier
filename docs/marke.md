@@ -2,8 +2,8 @@
 
 ![Zehn Zeichen](zeichen.jpg)
 
-- **Hauptlogo:** Z01 Haubenfalke. Mit Schrift ab etwa 18 mm Breite, darunter nur der Kopf.
-- **Schriftzug:** Z10 Société für Etiketten, Karten und Kartons.
+- **Hauptlogo:** Z01 Haubenfalke. Mit Schrift ab etwa 25 mm Breite, darunter nur der Kopf (`vektor/kopf.svg`).
+- **Schriftzug:** Z10 Hausschrift für Etiketten, Karten und Kartons.
 - **Stempel:** Z09 Kiste 454 für Versand und Arbeitskleidung.
 - **Vorrat:** Z02 bis Z08 für Knöpfe, Patches, Schmuck und Einzelstücke.
 
@@ -16,4 +16,4 @@
 | Sand | `#CDBB98` |
 | Flasche | `#1F3A2D` |
 
-Schriften, alle frei lizenziert: Pirata One, UnifrakturCook, Anton, Archivo Black, Rye, Bodoni Moda, Playfair Display.
+Schriften, alle frei lizenziert: Archivo, UnifrakturCook, Anton, Archivo Black, Rye, Bodoni Moda, Playfair Display.

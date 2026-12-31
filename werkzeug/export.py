@@ -1,13 +1,13 @@
 import json,runpy,os
 from PIL import Image
 B=__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/';D=runpy.run_path(B+'designs.py')['D'];M=runpy.run_path(B+'mock.py');G=M['G'];geo=M['geo']
-KAP={'logo':dict(n='Zeichen',t='Zehn Logos und Marken: vom kleinen Siegel bis zum Rückenbogen.'),'rider':dict(n='Reiter und Meer',t='Eure rote Tusche, weitererzählt. Eine Farbe, rauer Strich, leere Gesichter.'),'plate':dict(n='Porzellan',t='Zehn Teller für den Rücken. Feine Linien, eigene Tiere, eigene Ränder.'),'comic':dict(n='Der hagere Mann',t='Abenteuercomic mit eurer eigenen Figur. Trockener Titel, vollfarbig.'),'noir':dict(n='Nachtspiel',t='Der Pokertisch als Serie. Schwarz bleibt offen, der Stoff ist die Nacht.')}
+KAP={'logo':dict(n='Zeichen',t='Zehn Logos und Marken: vom kleinen Siegel bis zum Rückenbogen.'),'rider':dict(n='Reiter und Meer',t='Eure rote Tusche, weitererzählt. Eine Farbe, rauer Strich, leere Gesichter.'),'plate':dict(n='Porzellan',t='Zehn Teller für den Rücken. Feine Linien, eigene Tiere, eigene Ränder.'),'comic':dict(n='Der hagere Mann',t='Abenteuercomic mit eurer eigenen Figur. Trockener Titel, vollfarbig.'),'form':dict(n='Neue Formen',t='Runde zwei: Muster, Saum, Seidentuch, Karte und Etikett statt noch mehr Rückenprints.'),'noir':dict(n='Nachtspiel',t='Der Pokertisch als Serie. Schwarz bleibt offen, der Stoff ist die Nacht.')}
 out=[]
 for d in D:
     if not os.path.exists(B+f'out/print/{d[0]}.png'): print('fehlt',d[0]); continue
     im=Image.open(B+f'out/print/{d[0]}.png'); r=im.height/im.width; w,h,x,y=geo(d,d[3],r)
-    mm=round(w/G[d[3]][2]*600/5)*5 if d[3] not in('cap','shorts','tote') else {'cap':60,'shorts':80,'tote':240}[d[3]]
-    out.append(dict(id=d[0],n=d[2],g=d[3],c=d[4],ink=d[5],w=round(w,4),y=round(y,4),x=round(x,4),r=round(r,4),k=d[13] if len(d)==14 else d[-1],mono=d[-1] in('logo','rider','plate'),t=d[11],idee=d[12],ref=d[13],mm=mm))
+    mm=round(w/G[d[3]][2]*600/5)*5 if d[3] not in('cap','shorts','tote','scarf') else {'cap':60,'shorts':80,'tote':240,'scarf':900}[d[3]]
+    out.append(dict(id=d[0],n=d[2],g=d[3],c=d[4],ink=d[5],w=round(w,4),y=round(y,4),x=round(x,4),r=round(r,4),k=d[13] if len(d)==14 else d[-1],mono=d[-1] in('logo','rider','plate') or d[-1]=='form' and d[0] not in('V07','V10'),inv=os.path.exists(B+f'out/print/{d[0]}_inv_mask.png'),full=d[0] in('V01','V02'),w0=round(min(d[6]*1.3,.64),4),t=d[11],idee=d[12],ref=d[13],mm=mm))
 GG={k:dict(n=v[1],sc=v[2],x=v[3],y0=v[4],mh=v[5]) for k,v in G.items()}
 R=[
 dict(n='Chrome Hearts',u='https://www.chromehearts.com/',s='Glas, Düfte, Wäsche, Socken, Magazin, Läden',a='Der Onlineshop zeigt kaum Kleidung: Baccarat-Gläser, Parfum, Unterwäsche, Socken für 345 €. Dazu ein Magazin mit 14 Ausgaben. Ein Kreuz öffnet das Menü und steckt in jedem Ornament.',b='Ein Zeichen, das auf Glas, Knopf und Socke gleich gut sitzt. Dafür ist der Haubenfalke Z01 gebaut.',c='Kreuze, Banner und Lilien. Das ist deren Handschrift.'),

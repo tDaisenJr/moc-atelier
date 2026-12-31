@@ -2,9 +2,11 @@ import os,json,runpy,sys,numpy as np,cv2
 from PIL import Image
 B=__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/';D=runpy.run_path(B+'designs.py')['D'];S=B+'site/'
 # raw, Name, Torso-Breite im Bild, x, Oberkante Druck, max. Höhe
-G={'tee':(48,'T-Shirt Rücken',.5,.5,.19,.55),'teef':(47,'T-Shirt vorne',.5,.5,.24,.46),'ls':(49,'Longsleeve Rücken',.54,.5,.18,.54),'hood':(50,'Hoodie Rücken',.5,.5,.36,.42),'hoodf':(51,'Hoodie vorne',.5,.5,.38,.24),'jacket':(55,'Arbeitsjacke Rücken',.5,.5,.24,.46),'shorts':(53,'Badehose',.5,.30,.5,.3),'cap':(52,'Cap',.5,.5,.3,.3),'tote':(54,'Tote Bag',.6,.5,.42,.42)}
+G={'tee':(48,'T-Shirt Rücken',.5,.5,.19,.55),'teef':(47,'T-Shirt vorne',.5,.5,.24,.46),'ls':(49,'Longsleeve Rücken',.54,.5,.18,.54),'hood':(50,'Hoodie Rücken',.5,.5,.36,.42),'hoodf':(51,'Hoodie vorne',.5,.5,.38,.24),'jacket':(55,'Arbeitsjacke Rücken',.5,.5,.24,.46),'shorts':(53,'Badehose',.5,.30,.5,.3),'cap':(52,'Cap',.5,.5,.3,.3),'tote':(54,'Tote Bag',.6,.5,.42,.42),'scarf':(90,'Seidentuch',.93,.5,.06,.88)}
 if os.path.exists(B+'garm.json'):
     for k,v in json.load(open(B+'garm.json')).items(): G[k]=G[k][:2]+tuple(v)
+# feste Plätze für Runde zwei: Breite, Höhe, x, y
+OV={'V01':lambda r:(1.0,1.0,.5,.5),'V02':lambda r:(.90,.90*r,.5,.5),'V03':lambda r:(.70/r,.70,.5,.53),'V04':lambda r:(.50,.50*r,.5,.925-.25*r)}
 def prep(k):
     r=G[k][0]; p=B+f'raw/{r}.png'
     if not os.path.exists(p): return None
@@ -24,10 +26,11 @@ def prep(k):
 def rgb(h): return np.array([int(h[i:i+2],16) for i in(1,3,5)],'float32')/255
 def lum(h): return float((rgb(h)*[.3,.59,.11]).sum())
 def geo(d,k,r,same=True):
-    _,_,sc,x,y0,mh=G[k]; w=d[6]*1.3*sc if k not in('cap','shorts','tote') else d[6]*sc/.5
+    _,_,sc,x,y0,mh=G[k]; w=min(d[6]*1.3,.64)*sc if k not in('cap','shorts','tote') else d[6]*sc/.5
     h=w*r
     if h>mh: h=mh; w=h/r
     y=y0+h/2; dx=0
+    if d[0] in OV and k==d[3]: return OV[d[0]](r)
     if d[0] in('Z01','Z03') and k=='teef': y=.33; dx=.115
     return w,h,x+dx,y
 def comp(d,p,k,bg=(236,234,229)):
@@ -54,5 +57,5 @@ if __name__=='__main__':
         comp(d,P[d[3]],d[3]).resize((800,800),Image.LANCZOS).save(S+f'mock/{d[0]}.jpg',quality=86)
         im=Image.open(f); im.thumbnail((900,1100),Image.LANCZOS)
         if os.path.exists(B+f'out/print/{d[0]}_mask.png'):
-            im.quantize(64,method=2).save(S+f'art/{d[0]}.png',optimize=True); m=Image.new('RGBA',im.size,(0,0,0,255)); m.putalpha(im.getchannel('A')); m.quantize(32,method=2).save(S+f'art/{d[0]}_mask.png',optimize=True)
+            im.quantize(64,method=2).save(S+f'art/{d[0]}.png',optimize=True); q=Image.open(B+f'out/print/{d[0]}_mask.png').convert('L'); q.thumbnail((900,1100),Image.LANCZOS); m=Image.new('RGBA',q.size,(0,0,0,255)); m.putalpha(q); m.quantize(32,method=2).save(S+f'art/{d[0]}_mask.png',optimize=True)
         else: im.quantize(256,method=2).save(S+f'art/{d[0]}.png',optimize=True)

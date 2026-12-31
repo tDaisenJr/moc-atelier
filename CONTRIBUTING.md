@@ -12,6 +12,7 @@
 
 ## Hausregeln
 
+- Heller Druck auf dunklem Stoff braucht die umgekehrte Fassung (`vektor/<Nummer>_hell.svg`), sonst sieht das Motiv aus wie ein Fotonegativ.
 - Eine Druckfarbe, außer bei Comic und Nachtspiel.
 - Rauer Strich, leere Gesichter. Nur der hagere Mann hat eins.
 - Keine fremden Figuren, Logos oder Markenzeichen. Referenzen liefern das Prinzip, nie das Motiv.
